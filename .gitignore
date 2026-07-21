@@ -1,0 +1,5 @@
+.venv/
+data/*.gz
+airbnb_tokyo.db
+__pycache__/
+.ipynb_checkpoints/
